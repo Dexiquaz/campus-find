@@ -1,0 +1,15 @@
+{
+  "name": "campus-find",
+  "version": "1.0.0",
+  "description": "Full-stack Campus Lost & Found Portal",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "install-all": "npm install && cd frontend && npm install && cd ../backend && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
