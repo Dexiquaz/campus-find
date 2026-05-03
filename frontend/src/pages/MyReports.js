@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import api from '../api';
-import { Trash2, CheckCircle, Clock, MapPin, Loader, AlertCircle } from 'lucide-react';
+import { Trash2, Clock, MapPin, Loader, AlertCircle } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const MyReports = () => {
